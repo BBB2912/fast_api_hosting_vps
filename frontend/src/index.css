@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background: #f5f6fa; margin: 0; }
+.container { max-width: 560px; margin: 40px auto; background: #fff; border-radius: 10px; box-shadow: 0 0 12px #0001; padding: 30px; }
+h1 { text-align: center; margin-top: 0; }
+.user-form, .user-list { margin: 28px 0; }
+.user-form input { display: block; padding: 8px; border-radius: 4px; border: 1px solid #ccc; width: 100%; margin-bottom: 14px; }
+.user-form button { padding: 9px 16px; border: none; background: #007bfa; color: #fff; border-radius: 5px; font-size: 1rem; cursor: pointer; }
+.user-form button:disabled { background: #adc5e2; }
+.user-list table { width: 100%; border-collapse: collapse; }
+.user-list th, .user-list td { padding: 8px; border-bottom: 1px solid #eee; text-align: left; }
+.user-list th { background: #f0f4fa; }
+.user-list tr:last-child td { border-bottom: 0; }
